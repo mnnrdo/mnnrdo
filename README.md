@@ -8,7 +8,7 @@ I am interested in **statistical modeling, complex systems, incentive design, an
 
 ### Featured Projects
 
-- **Vélib’ Métropole — Urban Mobility & Incentive Design** *(R, Survival Analysis)*
+- **[Vélib’ Métropole — Urban Mobility & Incentive Design](https://github.com/mnnrdo/velib-network-regulation)** *(R, Survival Analysis)*
   Statistical study of 1,443 Paris bike-sharing stations (minute-by-minute occupancy, Kaplan–Meier depletion cycles, fleet logistics) and proposal of a user-incentive self-regulation mechanism.
 - **[Postural Control in Children With and Without Autism](https://github.com/mnnrdo/postural-control-autism-study)** *(R, Non-Parametric Statistics)*
   Collaborative statistical analysis of posturographic data (1:1 Mahalanobis matching, outlier detection, Mann–Whitney tests, Spearman correlations, profile heterogeneity).
