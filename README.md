@@ -23,9 +23,3 @@ I am interested in **statistical modeling, complex systems, incentive design, an
 
 - **Data & Statistics:** R (`tidyverse`, `ggplot2`, R Markdown), Python (`pandas`, `numpy`, `matplotlib`), SQL
 - **Creative & Interactive:** HTML/CSS/JS, Unity (C#), Blender, Krita
-
----
-
-### Links
-
-- Portfolio: [manon-roux-de-oliveira.pages.dev](https://manon-roux-de-oliveira.pages.dev/)
