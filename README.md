@@ -10,8 +10,8 @@ I am interested in **statistical modeling, complex systems, incentive design, an
 
 - **Vélib’ Métropole — Urban Mobility & Incentive Design** *(R, Survival Analysis)*
   Statistical study of 1,443 Paris bike-sharing stations (minute-by-minute occupancy, Kaplan–Meier depletion cycles, fleet logistics) and proposal of a user-incentive self-regulation mechanism.
-- **Postural Control in Children With and Without Autism** *(R, Non-Parametric Statistics)*
-  Collaborative statistical analysis of posturographic data (outlier detection, Mann–Whitney tests, Spearman correlations, profile heterogeneity).
+- **[Postural Control in Children With and Without Autism](https://github.com/mnnrdo/postural-control-autism-study)** *(R, Non-Parametric Statistics)*
+  Collaborative statistical analysis of posturographic data (1:1 Mahalanobis matching, outlier detection, Mann–Whitney tests, Spearman correlations, profile heterogeneity).
 - **Hospital Length of Stay & 30-Day Readmission in Diabetic Patients** *(Python, pandas, matplotlib)*
   Data cleaning and exploratory analysis of ~100,000 hospital encounters from the UCI Diabetes 130-US Hospitals dataset.
 - **[Narrative Wiki Editor](https://github.com/mnnrdo/narrative-wiki-editor)** *(Python, JavaScript, HTML/CSS)*
