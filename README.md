@@ -8,6 +8,8 @@ I am interested in **statistical modeling, complex systems, incentive design, an
 
 ### Featured Projects
 
+- **[League of Legends — End-to-End Data Science & Interactive Case Study](https://github.com/mnnrdo/lol-match-analysis)** *(R, Riot Games API, Econometrics, Canvas 2D)*
+  Incremental, fully anonymized ETL pipeline across 783 matches (723 PvP, 244 sessions, 198 timelines, 3,428 2D spatial events) with a reusable unlimited multi-account dashboard generator (`run_my_analysis.R`). Uncovers hidden confounding biases (32 disguised AI matches, Simpson's paradox on gold/min, Ranked Flex & DuoQ shifts) using session-clustered CR1 SEs, BH/Holm corrections, and calibrated out-of-time validation (AUC = 0.862, slope = 0.97, Brier = 0.151). [Live interactive dashboard ↗](https://mnnrdo.github.io/lol-match-analysis/)
 - **[Vélib’ Métropole — Urban Mobility & Incentive Design](https://github.com/mnnrdo/velib-network-regulation)** *(R, Survival Analysis)*
   Statistical study of 1,443 Paris bike-sharing stations (minute-by-minute occupancy, Kaplan–Meier depletion cycles, fleet logistics) and proposal of a user-incentive self-regulation mechanism.
 - **[Postural Control in Children With and Without Autism](https://github.com/mnnrdo/postural-control-autism-study)** *(R, Non-Parametric Statistics)*
