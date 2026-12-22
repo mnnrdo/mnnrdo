@@ -14,8 +14,8 @@ I am interested in **statistical modeling, complex systems, incentive design, an
   Collaborative statistical analysis of posturographic data (1:1 Mahalanobis matching, outlier detection, Mann–Whitney tests, Spearman correlations, profile heterogeneity).
 - **Hospital Length of Stay & 30-Day Readmission in Diabetic Patients** *(Python, pandas, matplotlib)*
   Data cleaning and exploratory analysis of ~100,000 hospital encounters from the UCI Diabetes 130-US Hospitals dataset.
-- **[Narrative Wiki Editor](https://github.com/mnnrdo/narrative-wiki-editor)** *(Python, JavaScript, HTML/CSS)*
-  Local-first interactive story tree, lore encyclopedia, and side-by-side AI-assisted revision editor built for collaborative game writing.
+- **[Narrative Wiki Editor](https://github.com/mnnrdo/narrative-wiki-editor)** *(Python, JavaScript, HTML/CSS · MIT · Zero Dependencies)*
+  Local-first interactive narrative engineering tool combining a branching story tree, side-by-side AI-assisted revision review, pure-SVG relationship graph with playable choice-aware timeline, epistemic character knowledge matrix (with dedicated `Player` column & automatic dramatic irony detection), branch-aware consistency audit, and full browser sandbox (`localStorage`, Undo/Redo, JSON import/export) — backed by an 8/8 Python test suite and WCAG AA/AAA light/dark themes. [Live bilingual demo ↗](https://mnnrdo.github.io/editor/?lang=en#acte-1)
 
 ---
 
